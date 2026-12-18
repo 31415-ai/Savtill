@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+  background: transparent;
+}
+html {
+  color-scheme: light dark;
+}
+html.reader {
+  color-scheme: dark;
+}
+body {
+  --foreground: light-dark(#242827, #ececeb);
+  --background: light-dark(#fff, #232323);
+  --chart-1: light-dark(#2754af, #95b6ff);
+  --chart-2: light-dark(#006957, #73dbc4);
+  --chart-3: light-dark(#995900, #ffbf55);
+  --sub: color-mix(in srgb, var(--foreground) 74%, transparent);
+  color: var(--foreground);
+  font:
+    14px/1.25 var(--font-sans, system-ui),
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main {
+  container-type: inline-size;
+  margin: 0 auto;
+  max-width: 300px;
+  padding-block: 8px;
+}
+.sw {
+  width: 100%;
+}
+dl,
+dd {
+  margin: 0;
+}
+dl > div:not([hidden]) {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  align-items: baseline;
+}
+dt {
+  color: var(--sub);
+}
+dd {
+  white-space: nowrap;
+}
+#input {
+  color: var(--chart-1);
+}
+#parameter {
+  color: var(--chart-3);
+}
+#result #output {
+  color: var(--chart-2);
+}
+#controls {
+  position: relative;
+  pointer-events: none;
+  font-size: 14px;
+  --offset: 50;
+}
+.with-equation #controls {
+  --offset: 122;
+}
+#controls > div {
+  position: absolute;
+  inset-inline: calc(25 / 264 * 100%);
+  bottom: calc(var(--offset) / 264 * 100cqi);
+  transform: translateY(50%);
+}
+.dual #controls > div:first-child {
+  bottom: calc((var(--offset) + 56) / 264 * 100cqi);
+}
+#result {
+  margin-inline: calc(25 / 264 * 100%);
+  padding-block: 4px 10px;
+}

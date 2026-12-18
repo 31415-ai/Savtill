@@ -1,0 +1,33 @@
+{
+  "toolId": "stt-model",
+  "name": "Whisper Base (multilingual)",
+  "version": "base-int8-20241002",
+  "assets": [
+    {
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.tar.bz2",
+      "type": "tar.bz2",
+      "bytes": 207557382,
+      "sha256": "911b2083efd7c0dca2ac3b358b75222660dc09fb716d64fbfc417ba6c99ff3de",
+      "files": [
+        {
+          "name": "base-decoder.int8.onnx",
+          "member": "sherpa-onnx-whisper-base/base-decoder.int8.onnx",
+          "bytes": 130672026,
+          "sha256": "9759d217388a01b3a4c7c15533201067b48ae819c4daafc8624e64b9409dc02d"
+        },
+        {
+          "name": "base-encoder.int8.onnx",
+          "member": "sherpa-onnx-whisper-base/base-encoder.int8.onnx",
+          "bytes": 29120534,
+          "sha256": "0b8fb1304b6109976038efff5ace81720e00386f3ff6b54ee8c75291ca0a1e11"
+        },
+        {
+          "name": "base-tokens.txt",
+          "member": "sherpa-onnx-whisper-base/base-tokens.txt",
+          "bytes": 816730,
+          "sha256": "b34b360dbb493e781e479794586d661700670d65564001f23024971d1f2fa126"
+        }
+      ]
+    }
+  ]
+}

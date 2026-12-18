@@ -1,0 +1,29 @@
+.stack {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  min-height: 19px;
+}
+.stack > * {
+  display: grid;
+  place-items: center;
+  position: relative;
+  box-shadow: 0 0 0 1.5px var(--panel-bg, var(--canvas));
+  background: var(--raised);
+  border-radius: 50%;
+}
+.stack svg {
+  color: var(--muted);
+}
+.stack > :not(:first-child) {
+  margin-inline-start: -5px;
+}
+.stack > :has(svg):not(:first-child) {
+  margin-inline-start: -2px;
+}
+.stack > :first-child {
+  z-index: 2;
+}
+.stack > :nth-child(2) {
+  z-index: 1;
+}

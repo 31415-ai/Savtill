@@ -1,0 +1,126 @@
+.composer {
+  padding: 8px 12px 12px;
+}
+.composer[data-dragging] {
+  border-color: #b6c4ff;
+  box-shadow: 0 0 0 3px #b7c6ff21;
+  background: #363741;
+}
+.composer[data-linked]:focus-within {
+  border-color: #a6b5ff85;
+  box-shadow: 0 0 0 3px #93a4ff1a;
+}
+.composer textarea {
+  resize: none;
+  min-height: 42px;
+  max-height: min(23dvh, 154px);
+  scrollbar-width: thin;
+  padding: 9px 10px;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.012em;
+}
+.composer [role='alert'] {
+  padding: 3px 10px;
+}
+.bar,
+.quote {
+  display: flex;
+  align-items: center;
+}
+.bar {
+  margin-top: 8px;
+  gap: 10px;
+}
+.bar button:first-child {
+  border-radius: 14px 14px 14px 18px;
+  background: #ffffff0e;
+  color: #cececf;
+}
+.bar button:first-child:hover:enabled {
+  background: #ffffff1e;
+  color: white;
+}
+.bar button:last-child svg {
+  transform: translateX(-0.5px);
+}
+.agent {
+  white-space: nowrap;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--muted);
+}
+.quote {
+  gap: 10px;
+  margin: 4px 0;
+  background: #929fff26;
+  border: 1px solid #b6c3ff14;
+  border-radius: 18px 18px 10px 10px;
+  padding: 6px 6px 6px 10px;
+  color: #d6dfff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.quote > svg {
+  translate: 0 1px;
+}
+.quote + div {
+  margin-top: 8px;
+}
+.quote span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+}
+.quote button {
+  margin-left: auto;
+  width: 30px;
+  height: 30px;
+}
+@media (max-width: 620px) {
+  .composer {
+    padding: 6px 10px 10px;
+    border-radius: 26px;
+  }
+  .composer textarea {
+    padding: 8px 10px;
+    min-height: 40px;
+  }
+  .bar {
+    margin-top: 6px;
+  }
+  .agent {
+    font-size: 13px;
+  }
+  .quote {
+    border-radius: 15px 15px 10px 10px;
+    padding: 5px 5px 5px 10px;
+    font-size: 13.5px;
+    gap: 8px;
+  }
+}
+@media (max-width: 370px) {
+  .agent {
+    font-size: 12.5px;
+  }
+}
+@media (max-width: 280px) {
+  .bar {
+    gap: 2px;
+  }
+}
+@media (max-height: 570px) {
+  .composer textarea {
+    max-height: 21dvh;
+  }
+}
+@media (max-height: 440px) {
+  .composer {
+    padding: 4px 9px 9px;
+  }
+  .bar {
+    margin-top: 1px;
+  }
+}

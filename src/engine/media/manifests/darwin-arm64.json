@@ -1,0 +1,108 @@
+{
+  "yt-dlp": {
+    "toolId": "yt-dlp",
+    "name": "yt-dlp",
+    "version": "2026.12.06",
+    "assets": [
+      {
+        "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_macos",
+        "type": "plain",
+        "bytes": 37491008,
+        "sha256": "4cc85940e10e5d7f8705d1461dba87fda6d9f703fc3ea3de978349c4492c1417",
+        "files": [
+          {
+            "name": "yt-dlp",
+            "bytes": 37491008,
+            "sha256": "4cc85940e10e5d7f8705d1461dba87fda6d9f703fc3ea3de978349c4492c1417",
+            "executable": true
+          }
+        ]
+      }
+    ]
+  },
+  "js-runtime": {
+    "toolId": "js-runtime",
+    "name": "Deno",
+    "version": "2.9.9",
+    "assets": [
+      {
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip",
+        "type": "zip",
+        "bytes": 39730351,
+        "sha256": "09a92f9c78ae8f6215631156dd5585f038aa81f9e20d185d6f8a7dcfe925e17f",
+        "files": [
+          {
+            "name": "deno",
+            "member": "deno",
+            "bytes": 84147312,
+            "sha256": "ae2721a7c8ab143131475fe3c28f36ac8b8a0fc0570821cb441e39e2f9e7f98d",
+            "executable": true
+          }
+        ]
+      }
+    ]
+  },
+  "ffmpeg": {
+    "toolId": "ffmpeg",
+    "name": "FFmpeg + ffprobe",
+    "version": "b6.1.1",
+    "assets": [
+      {
+        "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-darwin-arm64.gz",
+        "type": "gz",
+        "bytes": 19246198,
+        "sha256": "8923876afa8db5585022d7860ec7e589af192f441c56793971276d450ed3bbfa",
+        "files": [
+          {
+            "name": "ffmpeg",
+            "bytes": 45568216,
+            "sha256": "a90e3db6a3fd35f6074b013f948b1aa45b31c6375489d39e572bea3f18336584",
+            "executable": true
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-darwin-arm64.gz",
+        "type": "gz",
+        "bytes": 19207077,
+        "sha256": "d986a8ec7b030899fe66a8a288ed809a3543338705a3ce178cfb85869c5d80be",
+        "files": [
+          {
+            "name": "ffprobe",
+            "bytes": 45528808,
+            "sha256": "bb2db6f5d8cef919da12fbf592119a987202a8c060a886f3cab091f9cab90b64",
+            "executable": true
+          }
+        ]
+      }
+    ]
+  },
+  "stt-runtime": {
+    "toolId": "stt-runtime",
+    "name": "sherpa-onnx",
+    "version": "2.0.4",
+    "assets": [
+      {
+        "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.4/sherpa-onnx-v2.0.4-osx-arm64-shared-no-tts.tar.bz2",
+        "type": "tar.bz2",
+        "bytes": 30081908,
+        "sha256": "3cc8adbcccd438e6246c830ad27dff1bae7606fe83353a0af513b4c920dda824",
+        "files": [
+          {
+            "name": "bin/sherpa-onnx-offline",
+            "member": "sherpa-onnx-v2.0.4-osx-arm64-shared-no-tts/bin/sherpa-onnx-offline",
+            "bytes": 4630736,
+            "sha256": "2a7b3d23f79fb27260150afdaac03b8ed0675c3e49943fdcc9ab9e82efc2dc2e",
+            "executable": true
+          },
+          {
+            "name": "lib/libonnxruntime.dylib",
+            "member": "sherpa-onnx-v2.0.4-osx-arm64-shared-no-tts/lib/libonnxruntime.dylib",
+            "bytes": 28775120,
+            "sha256": "3567d114f7299d559993e536d605a6f46d7bc9d2542004accc80ee9bf5457f0b"
+          }
+        ]
+      }
+    ]
+  }
+}

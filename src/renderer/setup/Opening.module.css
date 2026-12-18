@@ -1,0 +1,123 @@
+.entry {
+  margin-top: var(--titlebar-height);
+  container: entry / size;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  scroll-padding: 16px;
+}
+.opening {
+  width: min(100% - 2 * var(--pad), 452px);
+  margin: auto;
+  flex: none;
+  padding: 20px 0 max(var(--safe-bottom), clamp(28px, 10cqh, 100px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.opening h1 {
+  grid-area: 1 / 1;
+}
+.art {
+  display: block;
+  width: 100%;
+  margin: auto;
+  overflow: visible;
+}
+.line {
+  font-size: 16px;
+  letter-spacing: -0.02em;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 7px 0 0;
+  grid-area: 2 / 1;
+}
+.line span {
+  color: var(--text);
+  font-weight: 470;
+  white-space: nowrap;
+}
+.access {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  min-height: 56px;
+  margin: clamp(24px, 5cqh, 34px) auto 0;
+  grid-area: 3 / 1;
+  width: 100%;
+}
+.choices {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+.form {
+  width: min(100%, 408px);
+  margin-inline: auto;
+}
+.keyRow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: text;
+  padding: 8px 9px;
+}
+.keyRow input {
+  height: 38px;
+  flex: 1 1 0;
+  padding: 0;
+  line-height: 24px;
+  font-size: 16px;
+}
+.keyRow input:first-child {
+  padding-inline-start: 11px;
+}
+.keyRow input[type='password']:not(:placeholder-shown) {
+  letter-spacing: 0.075em;
+}
+.keyRow button:last-child {
+  border-radius: 50%;
+}
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 12px;
+}
+.form [role='alert'],
+.access [role='alert'] {
+  margin-top: 9px;
+}
+@media (max-width: 460px) {
+  .line {
+    font-size: 14.5px;
+  }
+  .choices {
+    gap: 9px;
+  }
+  .keyRow {
+    padding: 7px 8px;
+    gap: 5px;
+  }
+  .keyRow input::placeholder {
+    font-size: 14.5px;
+  }
+}
+@media (max-width: 365px) {
+  .choices {
+    gap: 7px;
+  }
+  .keyRow {
+    gap: 3px;
+  }
+}
+@media (max-height: 480px) {
+  .opening {
+    padding-block: 10px;
+  }
+  .art {
+    max-height: clamp(82px, 100cqh - 160px, 166px);
+  }
+  .access {
+    margin-top: 15px;
+  }
+}

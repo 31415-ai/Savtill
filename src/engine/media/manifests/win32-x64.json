@@ -1,0 +1,114 @@
+{
+  "yt-dlp": {
+    "toolId": "yt-dlp",
+    "name": "yt-dlp",
+    "version": "2026.12.06",
+    "assets": [
+      {
+        "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
+        "type": "plain",
+        "bytes": 23634477,
+        "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
+        "files": [
+          {
+            "name": "yt-dlp.exe",
+            "bytes": 23634477,
+            "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
+            "executable": true
+          }
+        ]
+      }
+    ]
+  },
+  "js-runtime": {
+    "toolId": "js-runtime",
+    "name": "Deno",
+    "version": "2.9.9",
+    "assets": [
+      {
+        "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
+        "type": "zip",
+        "bytes": 44360302,
+        "sha256": "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade",
+        "files": [
+          {
+            "name": "deno.exe",
+            "member": "deno.exe",
+            "bytes": 101419296,
+            "sha256": "0c4af03c7512cd49fb3133539a75d4df13359ea4dc60fbf0029c8303ec061b88",
+            "executable": true
+          }
+        ]
+      }
+    ]
+  },
+  "ffmpeg": {
+    "toolId": "ffmpeg",
+    "name": "FFmpeg + ffprobe",
+    "version": "b6.1.1",
+    "assets": [
+      {
+        "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-win32-x64.gz",
+        "type": "gz",
+        "bytes": 29581307,
+        "sha256": "8883a3dffbd0a16cf4ef95206ea05283f78908dbfb118f73c83f4951dcc06d77",
+        "files": [
+          {
+            "name": "ffmpeg.exe",
+            "bytes": 82797568,
+            "sha256": "04e1307997530f9cf2fe35cba2ca7e8875ca91da02f89d6c7243df819c94ad00",
+            "executable": true
+          }
+        ]
+      },
+      {
+        "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-win32-x64.gz",
+        "type": "gz",
+        "bytes": 29521644,
+        "sha256": "f309e6223ad89d2fe54bccd420a7709b66fd27540674e92309578ed491a43c8d",
+        "files": [
+          {
+            "name": "ffprobe.exe",
+            "bytes": 82668032,
+            "sha256": "3a7e2dc003dc2cd1472827e4c7c4f056ae1ae0ae7c5bbc580c99b49827351ba4",
+            "executable": true
+          }
+        ]
+      }
+    ]
+  },
+  "stt-runtime": {
+    "toolId": "stt-runtime",
+    "name": "sherpa-onnx",
+    "version": "2.0.4",
+    "assets": [
+      {
+        "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.4/sherpa-onnx-v2.0.4-win-x64-shared-MT-Release-no-tts.tar.bz2",
+        "type": "tar.bz2",
+        "bytes": 32427158,
+        "sha256": "156c0bc9d11c2e487988af145b1884e52b407930e4fbe5f0ff16fb65c7a639a8",
+        "files": [
+          {
+            "name": "bin/sherpa-onnx-offline.exe",
+            "member": "sherpa-onnx-v2.0.4-win-x64-shared-MT-Release-no-tts/bin/sherpa-onnx-offline.exe",
+            "bytes": 3924480,
+            "sha256": "8baf09f5c71bf8b1b9553f65b81004cc2064101b617d9bc9f134932a0f80d64d",
+            "executable": true
+          },
+          {
+            "name": "bin/onnxruntime.dll",
+            "member": "sherpa-onnx-v2.0.4-win-x64-shared-MT-Release-no-tts/bin/onnxruntime.dll",
+            "bytes": 17799168,
+            "sha256": "7f66f939a881baf4f46a2216496798edf4a1429878b646d12674aa62f27d8a25"
+          },
+          {
+            "name": "bin/onnxruntime_providers_shared.dll",
+            "member": "sherpa-onnx-v2.0.4-win-x64-shared-MT-Release-no-tts/bin/onnxruntime_providers_shared.dll",
+            "bytes": 104960,
+            "sha256": "551d0e1fe4c227d8542314ba718d52f4379e0c7bfe729a37c59833a884e27b4d"
+          }
+        ]
+      }
+    ]
+  }
+}

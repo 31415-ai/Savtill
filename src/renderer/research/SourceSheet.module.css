@@ -1,0 +1,79 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0 var(--inset) 12px;
+  flex: none;
+}
+.filters button {
+  border-radius: 18px;
+  color: var(--muted);
+  background: #ffffff08;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  min-height: 32px;
+  padding-inline: 11px;
+}
+.filters button:hover {
+  color: white;
+  background: #ffffff13;
+}
+.filters button[aria-pressed='true'] {
+  color: #232323;
+  background: #f6f6f6;
+}
+.error {
+  flex: none;
+  padding: 0 var(--inset) 10px;
+}
+.items {
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-inline-start: var(--inset);
+  scrollbar-width: thin;
+  min-height: 0;
+}
+.items li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  width: calc(100cqw - 2 * var(--inset));
+  list-style: none;
+  padding: 13px 0;
+  font-size: 15px;
+  line-height: 21px;
+  overflow-wrap: anywhere;
+}
+.items li + li {
+  border-top: 1px solid var(--hairline);
+}
+.items li > svg {
+  margin: -1px 0 -1px -2px;
+}
+.items li > div {
+  min-width: 0;
+}
+.items small,
+.items p {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.links {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.links button {
+  margin-top: 8px;
+}
+@media (max-width: 620px) {
+  .items li {
+    gap: 10px;
+    font-size: 14.5px;
+    padding-block: 12px;
+  }
+}

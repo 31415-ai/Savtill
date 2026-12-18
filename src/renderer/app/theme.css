@@ -1,0 +1,209 @@
+@font-face {
+  font-family: Geist;
+  src: url('../../assets/fonts/geist.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'STIX Two Math';
+  src: url('../../assets/fonts/stix-two-math.woff2') format('woff2');
+  font-display: block;
+}
+
+:root {
+  color-scheme: dark;
+  --canvas: #232323;
+  --surface: #303030;
+  --raised: #444;
+  --popover: #303031;
+  --border: #ffffff25;
+  --hairline: #ffffff15;
+  --dim: #a4a4a6;
+  --muted: #bdbdbf;
+  --text: #eeeef0;
+  --ink: #fafafa;
+  --tint: #54afff;
+  --lavender: #c4ceff;
+  --lavender-ink: #202649;
+  --ui: Geist, system-ui, sans-serif;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --shadow: 0 16px 45px #0005, 0 2px 9px #0002;
+  --top: 72px;
+  --titlebar-height: min(52px, var(--top));
+  --action-height: 40px;
+  --pad: 34px;
+  --wide: 764px;
+  --column: min(var(--wide), 100% - 2 * var(--pad));
+  --message-inset: 19px;
+  --question-top: 28px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  scrollbar-color: #ffffff33 transparent;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+ol,
+ul {
+  margin: 0;
+  padding: 0;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font: 410 16px/1.58 var(--ui);
+  letter-spacing: -0.014em;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  user-select: none;
+}
+article,
+textarea,
+input {
+  user-select: text;
+}
+article button {
+  user-select: none;
+}
+#root {
+  height: 100dvh;
+  isolation: isolate;
+}
+#root::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto;
+  height: var(--titlebar-height);
+  app-region: drag;
+  user-select: none;
+}
+button,
+a,
+textarea,
+input,
+select {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+button,
+a,
+[role='button'],
+[role='menuitem'] {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  white-space: nowrap;
+  transition:
+    background-color 0.14s,
+    color 0.14s,
+    transform 0.15s var(--ease),
+    box-shadow 0.15s;
+}
+button:disabled,
+[data-disabled] {
+  cursor: default;
+}
+:focus-visible {
+  outline: 2px solid var(--tint);
+  outline-offset: 3px;
+}
+:focus:not(:focus-visible),
+[tabindex='-1']:focus {
+  outline: none;
+}
+button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+input,
+textarea {
+  display: block;
+  width: 100%;
+  outline: none;
+  caret-color: var(--tint);
+}
+::placeholder {
+  color: var(--dim);
+}
+::selection {
+  background: #7789ee58;
+  color: #f3f5ff;
+}
+strong,
+b {
+  font-weight: 580;
+}
+svg {
+  display: block;
+  flex-shrink: 0;
+}
+html:has([data-base-ui-inert]) {
+  scrollbar-gutter: auto;
+}
+@media (max-width: 620px) {
+  :root {
+    --top: 58px;
+    --pad: 16px;
+    --message-inset: 16px;
+    --question-top: 20px;
+  }
+}
+@media (max-height: 695px) {
+  :root {
+    --question-top: 13px;
+  }
+}
+@media (max-height: 570px) {
+  :root {
+    --top: 47px;
+  }
+  :root:has(main[data-platform='darwin']) {
+    --top: 52px;
+  }
+}
+@media (max-height: 525px) {
+  :root {
+    --question-top: 7px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (forced-colors: active) {
+  button {
+    border: 1px solid ButtonText;
+  }
+  button:disabled {
+    border-color: GrayText;
+  }
+}

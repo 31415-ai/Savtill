@@ -1,0 +1,106 @@
+.sw {
+  --ink: var(--foreground, CanvasText);
+  --paper: var(--background, Canvas);
+  --blue: var(--chart-1, light-dark(#2059cb, #87aaff));
+  --green: var(--chart-2, light-dark(#007c70, #4ed4bc));
+  --gold: var(--chart-3, light-dark(#d17b00, #ffbd31));
+  --muted: color-mix(in srgb, var(--ink) 64%, transparent);
+  --axis: color-mix(in srgb, var(--ink) 33%, transparent);
+  --grid: color-mix(in srgb, var(--ink) 10%, transparent);
+  display: block;
+  width: min(100%, 264px);
+  margin: auto;
+  color: var(--ink);
+  font:
+    italic 17px Georgia,
+    'Times New Roman',
+    serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: pan-y;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.sw text {
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  fill: currentColor;
+}
+.sw .halo {
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 3.6px;
+}
+.sw .number {
+  font:
+    14px var(--font-sans, system-ui),
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.sw .formula {
+  font-size: 21px;
+}
+.sw .roman {
+  font-style: normal;
+}
+.sw [role='button'],
+.sw [role='slider'] {
+  cursor: pointer;
+  touch-action: manipulation;
+  outline: none;
+}
+.sw .grip,
+.sw .surface {
+  cursor: grab;
+  touch-action: none;
+}
+.sw .grip:active,
+.sw .surface:active {
+  cursor: grabbing;
+}
+.sw .glow {
+  fill: currentColor;
+  fill-opacity: 0.16;
+}
+.sw .grip:active .glow {
+  fill-opacity: 0.34;
+}
+.sw .arrow {
+  fill: none;
+  stroke: color-mix(in srgb, var(--ink) 54%, transparent);
+  stroke-width: 1.45;
+}
+.sw :focus-visible .hit {
+  stroke: var(--ink);
+  stroke-width: 1.2;
+  stroke-dasharray: 2 3;
+}
+.sw .term[aria-pressed='true'] .hit {
+  fill: currentColor;
+  fill-opacity: 0.09;
+}
+.sw .term .rule {
+  stroke: currentColor;
+  stroke-width: 2.6;
+}
+.sw .tag[aria-pressed='true'] text {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.sw [data-part].dim {
+  opacity: 0.24;
+}
+.sw .term.active .rule {
+  stroke-width: 4;
+}
+@media (hover: hover) {
+  .sw .tag:hover text {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .sw .grip:hover .glow {
+    fill-opacity: 0.27;
+  }
+}

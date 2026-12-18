@@ -1,0 +1,192 @@
+.track {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 32px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.button {
+  position: relative;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  gap: 9px;
+  border-radius: 16px;
+  padding-inline: var(--message-inset);
+  outline-offset: -2px;
+  font: 450 13px/18px var(--ui);
+  letter-spacing: -0.014em;
+  color: #b1b1b6;
+  font-variant-numeric: tabular-nums;
+}
+.button:active:not(:disabled) {
+  transform: none;
+  background: #ffffff10;
+}
+.button::after {
+  position: absolute;
+  content: '';
+  inset: -5px 0;
+}
+.button[aria-expanded='true'],
+.button:hover {
+  color: #f2f2f5;
+  background: #ffffff0c;
+}
+.button span:first-child {
+  text-align: end;
+}
+.cost {
+  display: flex;
+  align-items: center;
+  color: #d1d1d5;
+  font-weight: 480;
+  gap: inherit;
+}
+.cost::before {
+  content: '';
+  width: 1px;
+  height: 10px;
+  display: block;
+  background: #ffffff29;
+}
+.layer {
+  z-index: 25;
+}
+.popup {
+  width: min(324px, 100vw - 24px);
+  font-size: 13px;
+  line-height: 1.45;
+  letter-spacing: -0.012em;
+}
+.popup > div {
+  padding: 12px 14px;
+}
+.title {
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 11px;
+}
+.popup p {
+  color: var(--dim);
+  font-size: 12px;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+.popup table {
+  table-layout: fixed;
+  border-spacing: 0;
+  width: 100%;
+  font-size: inherit;
+  line-height: inherit;
+  font-variant-numeric: tabular-nums;
+}
+.popup th,
+.popup td {
+  text-align: right;
+  padding: 4px 0;
+  white-space: nowrap;
+  font-weight: 440;
+}
+.popup th:first-child {
+  text-align: left;
+  white-space: normal;
+}
+.popup thead th {
+  color: #b7b7bb;
+  font-size: 12px;
+  padding-block: 0 7px;
+}
+.popup tbody th {
+  color: #ceced1;
+}
+.sub > * {
+  color: var(--dim) !important;
+  font-size: 12px;
+  padding-top: 0 !important;
+}
+.sub th {
+  padding-left: 10px;
+}
+.popup tbody tr:last-child > * {
+  padding-bottom: 10px;
+}
+.popup tfoot tr:first-child > * {
+  border-top: 1px solid var(--hairline);
+  padding-top: 10px;
+  font-weight: 550;
+}
+.popup tfoot td {
+  color: #cdd5ff;
+}
+.ring {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin-right: -2px;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+}
+.ring circle:first-child {
+  stroke: #ffffff26;
+}
+.ring circle:last-child {
+  stroke: var(--lavender);
+}
+.of {
+  color: #8f8f94;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 9px;
+  font-variant-numeric: tabular-nums;
+  color: #ceced1;
+}
+.row h3 {
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--ink);
+}
+.count {
+  color: var(--dim);
+  font-size: 12px;
+}
+.context {
+  margin: 0 -14px 13px;
+  padding: 0 14px 12px;
+  border-bottom: 1px solid var(--hairline);
+}
+.context .row {
+  margin-bottom: 0;
+}
+.bar {
+  height: 6px;
+  margin: 9px 0 8px;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #ffffff14;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--lavender);
+}
+.popup .context p {
+  margin: 0;
+}
+@media (max-width: 620px) {
+  .button {
+    font-size: 12.5px;
+    gap: 8px;
+  }
+}

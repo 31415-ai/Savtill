@@ -1,0 +1,112 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0007;
+  z-index: 20;
+}
+.popup {
+  --inset: 24px;
+  --safe-height: calc(100dvh - 2 * var(--titlebar-height));
+  --sheet: #29292a;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  z-index: 21;
+  height: fit-content;
+  max-height: var(--safe-height);
+  width: min(438px, 100vw - 32px);
+  overflow: hidden;
+  outline: none;
+  background: var(--sheet);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  border: 1px solid #ffffff21;
+  border-radius: 26px;
+}
+.backdrop,
+.popup {
+  transition: opacity 200ms var(--ease);
+}
+.popup {
+  transition-property: opacity, transform;
+}
+@starting-style {
+  .backdrop,
+  .popup {
+    opacity: 0;
+  }
+  .popup {
+    transform: scale(0.96);
+  }
+}
+.backdrop[data-ending-style],
+.popup[data-ending-style] {
+  opacity: 0;
+  transition-duration: 150ms;
+  pointer-events: none;
+}
+.popup[data-ending-style] {
+  transform: scale(0.96);
+}
+.body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+  min-height: 0;
+}
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px calc(var(--inset) - 12px) 8px var(--inset);
+  flex: none;
+}
+.head[data-compact] {
+  position: absolute;
+  inset: 0 0 auto auto;
+  padding: 12px calc(var(--inset) - 12px);
+  z-index: 1;
+}
+.title {
+  font-size: 17px;
+  font-weight: 545;
+  letter-spacing: -0.025em;
+}
+.popup[data-layout='list'] {
+  width: min(650px, 100vw - 32px);
+  max-height: min(735px, 85dvh, var(--safe-height));
+}
+.popup[data-layout='history'] {
+  width: min(590px, 100vw - 32px);
+  max-height: min(702px, 88dvh, var(--safe-height));
+}
+.popup:is([data-layout='list'], [data-layout='history']) .body {
+  container-type: inline-size;
+}
+.popup[data-layout='tools'] {
+  width: min(426px, 100vw - 30px);
+}
+.popup[data-layout='image'] {
+  width: fit-content;
+  max-width: calc(100vw - 28px);
+  background: #111;
+  border-radius: 18px;
+}
+.popup[data-layout='image'] button {
+  background: #242427da;
+  color: var(--text);
+}
+@media (max-width: 620px) {
+  .popup {
+    --inset: 20px;
+  }
+  .popup[data-layout='list'] {
+    margin: auto 0 0;
+    transform-origin: bottom;
+    width: 100%;
+    max-height: 83dvh;
+    border-radius: 26px 26px 0 0;
+    border-width: 1px 0 0;
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "name": "savtill",
+  "productName": "Savtill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Research articles with traceable sources and interactive explanations.",
+  "keywords": [],
+  "license": "MIT",
+  "author": {
+    "name": "31415-ai",
+    "email": "122015393+31415-ai@users.noreply.github.com"
+  },
+  "main": ".vite/build/main.cjs",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "release": "electron-forge release",
+    "lint": "oxlint && oxfmt --check",
+    "lint:fix": "oxlint --fix && oxfmt --write",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:generate": "drizzle-kit generate",
+    "media:update": "node scripts/update-media-manifest.mts",
+    "make:appimage": "sh scripts/make-appimage.sh"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^8.0.1",
+    "@electron-forge/maker-deb": "^8.0.1",
+    "@electron-forge/maker-rpm": "^8.0.1",
+    "@electron-forge/maker-squirrel": "^8.0.1",
+    "@electron-forge/maker-zip": "^8.0.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^8.0.1",
+    "@electron-forge/plugin-fuses": "^8.0.1",
+    "@electron-forge/plugin-vite": "^8.0.1",
+    "@electron/fuses": "^2.1.3",
+    "@types/electron-squirrel-startup": "^1.0.2",
+    "@types/emscripten": "1.41.6",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/tar-stream": "3.1.5",
+    "@types/unbzip2-stream": "1.4.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "drizzle-kit": "1.0.0-rc.6",
+    "electron": "45.7.0",
+    "oxfmt": "^0.41.0",
+    "oxlint": "^1.97.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2",
+    "vitest": "4.1.12"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.133",
+    "@base-ui/react": "1.9.0",
+    "@embedpdf/pdfium": "2.15.1",
+    "@pierre/words": "0.3.0",
+    "@tanstack/react-query": "5.108.7",
+    "@trpc/client": "11.19.0",
+    "@trpc/server": "11.19.0",
+    "acorn": "8.19.2",
+    "ai": "7.1.4",
+    "cheerio": "1.2.0",
+    "drizzle-orm": "1.0.0-rc.6",
+    "electron-squirrel-startup": "^1.0.1",
+    "electron-trpc": "1.0.0",
+    "fast-xml-parser": "5.12.1",
+    "fflate": "0.8.4",
+    "ipaddr.js": "2.5.0",
+    "jsonc-parser": "^3.3.1",
+    "motion": "15.0.2",
+    "openpgp": "6.3.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tar-stream": "3.3.0",
+    "unbzip2-stream": "1.4.3",
+    "zod": "4.6.7",
+    "zustand": "5.1.0"
+  },
+  "overrides": {
+    "cheerio": {
+      "css-what": "8.1.0"
+    },
+    "node-gyp": {
+      "tar": "8.1.8"
+    },
+    "oxfmt": {
+      "tinypool": "2.1.2"
+    }
+  }
+}
